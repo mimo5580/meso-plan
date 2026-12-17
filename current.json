@@ -1,0 +1,116 @@
+{
+  "format": "meso-plan",
+  "schemaVersion": 1,
+  "version": 1,
+  "updatedAt": "2026-12-17",
+
+  "exercises": [
+    { "id": "box-jump", "name": "Box Jump", "match": ["Box Jumps"], "define": { "loadConvention": "bodyweight", "tracksHeight": true, "muscles": {} } },
+    { "id": "squat", "name": "Squat (Barbell)", "match": ["Squat", "Back Squat", "Barbell Squat", "Kniebeuge"], "define": { "loadConvention": "barbell_plates", "muscles": { "Quads": 1, "Glutes": 0.5 }, "group": "Squat pattern" } },
+    { "id": "incline-bench-press-barbell", "name": "Incline Bench Press (Barbell)", "match": ["Incline Barbell Bench Press", "Barbell Incline Bench Press", "Schrägbankdrücken mit Langhantel"], "define": { "loadConvention": "barbell_plates", "muscles": { "Chest": 1, "Front Delts": 0.5, "Triceps": 0.5 }, "group": "Horizontal press" } },
+    { "id": "bulgarian-split-squat", "name": "Bulgarian Split Squat (Dumbbell)", "match": ["Bulgarian Split Squat", "Bulgarian Split Squats", "Bulgarische Split-Squats"], "define": { "loadConvention": "per_dumbbell", "limbCount": 2, "isUnilateral": true, "muscles": { "Quads": 1, "Glutes": 0.5 }, "group": "Squat pattern" } },
+    { "id": "chest-supported-row", "name": "Chest Supported Row (Dumbbell)", "match": ["Chest Supported Row", "Chest Supported Incline Row (Dumbbell)", "Incline Row (Dumbbell)", "Brustgestütztes Rudern"], "define": { "loadConvention": "per_dumbbell", "limbCount": 2, "muscles": { "Upper Back": 1, "Lats": 1, "Biceps": 0.5 }, "group": "Horizontal row" } },
+    { "id": "suitcase-carry", "name": "Suitcase Carry", "match": ["Suitcase Carries", "Suitcase Carry (Dumbbell)", "Suitcase Carry (Kettlebell)"], "define": { "loadConvention": "per_dumbbell", "limbCount": 1, "isUnilateral": true, "metric": "time", "muscles": { "Forearms": 1, "Traps": 0.5 }, "group": "Grip" } },
+    { "id": "reverse-fly", "name": "Reverse Fly (Dumbbell)", "match": ["Reverse Fly", "Reverse Flys", "Rear Delt Fly", "Bent Over Reverse Fly", "Reverse Fly (Machine)", "Reverse Fly (Cable)"], "define": { "loadConvention": "per_dumbbell", "limbCount": 2, "muscles": { "Rear Delts": 1, "Upper Back": 0.5 }, "group": "Rear delt" } },
+    { "id": "medicine-ball-chest-pass", "name": "Medicine Ball Chest Pass", "match": ["Medicine Ball Chest Throw", "Medizinball-Brustwurf", "Plyo Push Up", "Clap Push Up"], "define": { "loadConvention": "bodyweight", "muscles": {} } },
+    { "id": "trap-bar-deadlift", "name": "Trap Bar Deadlift", "match": ["Deadlift (Trap bar)", "Hex Bar Deadlift", "Trap-Bar-Kreuzheben"], "define": { "loadConvention": "barbell_plates", "muscles": { "Glutes": 1, "Hamstrings": 0.5, "Quads": 0.5, "Lower Back": 0.5 }, "group": "Hip hinge" } },
+    { "id": "pull-up", "name": "Pull Up", "match": ["Pull-Up", "Pull Ups", "Pullup", "Pull Up (Weighted)", "Weighted Pull Up", "Klimmzüge"], "define": { "loadConvention": "bodyweight_plus_load", "muscles": { "Lats": 1, "Biceps": 0.5 }, "group": "Vertical pull" } },
+    { "id": "overhead-press", "name": "Overhead Press (Barbell)", "match": ["Overhead Press", "Standing Overhead Press", "Military Press", "Schulterdrücken stehend"], "define": { "loadConvention": "barbell_plates", "muscles": { "Front Delts": 1, "Triceps": 0.5 }, "group": "Vertical press" } },
+    { "id": "single-leg-rdl", "name": "Single Leg Romanian Deadlift (Dumbbell)", "match": ["Single Leg Romanian Deadlift", "Single Leg RDL", "Single-Leg RDL", "Einbeiniges rumänisches Kreuzheben"], "define": { "loadConvention": "per_dumbbell", "limbCount": 1, "isUnilateral": true, "muscles": { "Hamstrings": 1, "Glutes": 1 }, "group": "Hip hinge" } },
+    { "id": "face-pull", "name": "Face Pull (Cable)", "match": ["Face Pull", "Face Pulls", "Cable Face Pull"], "define": { "loadConvention": "machine_stack", "muscles": { "Rear Delts": 1, "Upper Back": 0.5 }, "group": "Rear delt" } },
+    { "id": "farmers-walk", "name": "Farmer's Walk", "match": ["Farmers Walk", "Farmer Carry", "Farmer's Carry", "Farmers Carry"], "define": { "loadConvention": "per_dumbbell", "limbCount": 2, "metric": "time", "muscles": { "Forearms": 1, "Traps": 0.5 }, "group": "Grip" } },
+    { "id": "chest-dip", "name": "Chest Dip", "match": ["Chest Dips", "Dips", "Dip", "Weighted Dip"], "define": { "loadConvention": "bodyweight_plus_load", "muscles": { "Chest": 1, "Triceps": 0.5, "Front Delts": 0.5 }, "group": "Horizontal press" } },
+    { "id": "incline-bench-press-dumbbell", "name": "Incline Bench Press (Dumbbell)", "match": ["Incline Dumbbell Press", "Incline Bench Press", "Schrägbankdrücken mit Kurzhanteln"], "define": { "loadConvention": "per_dumbbell", "limbCount": 2, "muscles": { "Chest": 1, "Front Delts": 0.5, "Triceps": 0.5 }, "group": "Horizontal press" } },
+    { "id": "chest-fly", "name": "Chest Fly (Cable)", "match": ["Cable Fly", "Cable Crossover", "Chest Fly", "Butterfly", "Pec Deck (Machine)", "Chest Fly (Machine)"], "define": { "loadConvention": "machine_stack", "muscles": { "Chest": 1, "Front Delts": 0.25 }, "group": "Chest fly" } },
+    { "id": "lateral-raise", "name": "Lateral Raise (Dumbbell)", "match": ["Lateral Raise", "Lateral Raises", "Dumbbell Lateral Raise", "Seitheben"], "define": { "loadConvention": "per_dumbbell", "limbCount": 2, "muscles": { "Side Delts": 1 }, "group": "Lateral raise" } },
+    { "id": "overhead-triceps-extension", "name": "Overhead Triceps Extension (Cable)", "match": ["Overhead Triceps Extension", "Triceps Extension", "Overhead Cable Triceps Extension", "Trizepsdrücken über Kopf"], "define": { "loadConvention": "machine_stack", "muscles": { "Triceps": 1 }, "group": "Triceps" } },
+    { "id": "bicep-curl", "name": "Bicep Curl (Dumbbell)", "match": ["Bicep Curl", "Biceps Curl", "Dumbbell Curl", "Bizepscurls"], "define": { "loadConvention": "per_dumbbell", "limbCount": 2, "muscles": { "Biceps": 1, "Forearms": 0.5 }, "group": "Biceps curl" } },
+    { "id": "leg-curl", "name": "Leg Curl (Machine)", "match": ["Seated Leg Curl (Machine)", "Lying Leg Curl (Machine)", "Leg Curl", "Beinbeuger"], "define": { "loadConvention": "machine_stack", "muscles": { "Hamstrings": 1 }, "group": "Knee flexion" } },
+    { "id": "kettlebell-swing", "name": "Kettlebell Swing", "match": ["Kettlebell Swings", "KB Swing", "Kettlebell-Swings"], "define": { "loadConvention": "per_dumbbell", "limbCount": 1, "muscles": { "Glutes": 1, "Hamstrings": 0.5 }, "group": "Hip hinge" } },
+    { "id": "zone-2-cardio", "name": "Zone 2 Cardio", "match": ["Zone 2"], "define": { "loadConvention": "bodyweight", "metric": "distance_time", "tracksIncline": true, "muscles": {}, "group": "Conditioning" } },
+    { "id": "turkish-get-up", "name": "Turkish Get-up", "match": ["Turkish Get Up", "Turkish Getup", "TGU"], "define": { "loadConvention": "per_dumbbell", "limbCount": 1, "isUnilateral": true, "muscles": { "Abs": 1, "Front Delts": 0.5 } } },
+    { "id": "pallof-press", "name": "Pallof Press (Cable)", "match": ["Pallof Press", "Cable Pallof Press"], "define": { "loadConvention": "machine_stack", "isUnilateral": true, "muscles": { "Abs": 1 } } },
+    { "id": "single-leg-stand-eyes-closed", "name": "Single-Leg Stand (Eyes Closed)", "match": ["Einbeinstand mit geschlossenen Augen", "Single Leg Balance"], "define": { "loadConvention": "bodyweight_plus_load", "isUnilateral": true, "metric": "time", "muscles": {} } },
+    { "id": "intervals-4x4", "name": "4×4 Intervals", "match": ["4x4 Intervals", "Intervalle 4x4"], "define": { "loadConvention": "bodyweight", "metric": "distance_time", "muscles": {}, "group": "Conditioning" } },
+    { "id": "copenhagen-plank", "name": "Copenhagen Plank", "match": ["Copenhagen Plank (Knee)", "Kopenhagen Plank"], "define": { "loadConvention": "bodyweight_plus_load", "isUnilateral": true, "metric": "time", "muscles": { "Abs": 1 } } },
+    { "id": "dead-bug", "name": "Dead Bug", "match": ["Dead Bugs", "Weighted Dead Bug"], "define": { "loadConvention": "bodyweight_plus_load", "isUnilateral": true, "muscles": { "Abs": 1 } } },
+    { "id": "deep-squat-hold", "name": "Deep Squat Hold", "match": ["Tiefe Hocke", "Goblet Squat Hold", "Squat Hold"], "define": { "loadConvention": "bodyweight_plus_load", "metric": "time", "muscles": {} } }
+  ],
+
+  "routines": [
+    {
+      "id": "kraft-a",
+      "name": "Kraft A – Kniebeuge + Drücken",
+      "warmup": "8 Min: 90/90-Hüftmobilisation, Rotation der Brustwirbelsäule, Sprunggelenk – je 1 × 8–10, locker.",
+      "note": "Woche 1–2 nach dem Trek: Grundübungen mit RIR 3–4, ab Woche 3 RIR 2. Schrägbankdrücken ist die einzige schwere Druckübung des Tages, deshalb vor dem Zirkel. Zirkel A: die drei Übungen direkt hintereinander, danach 60–90 s Pause, insgesamt 3 Runden.",
+      "cooldown": "3–5 Min: Couch Stretch, Brustdehnung an der Wand oder im Türrahmen, Hängen an der Stange – je 2 × 30–45 s.",
+      "exercises": [
+        { "exercise": "box-jump", "sets": 4, "repMin": 3, "repMax": 3, "note": "Power, zählt zum Warm-up · maximal explosiv, weich landen · Pause 60–90 s" },
+        { "exercise": "squat", "sets": 4, "repMin": 4, "repMax": 6, "superset": "Grund", "note": "RIR 2 · Pause 2–3 Min · im Wechsel mit Schrägbankdrücken" },
+        { "exercise": "incline-bench-press-barbell", "sets": 4, "repMin": 5, "repMax": 8, "superset": "Grund", "note": "RIR 2 · Bank auf 15–30° · Pause 2–3 Min · alternativ Kurzhanteln oder Multipresse" },
+        { "exercise": "bulgarian-split-squat", "sets": 3, "repMin": 8, "repMax": 8, "superset": "Zirkel", "note": "Zirkel A · RIR 2 · 8 pro Seite · direkt weiter" },
+        { "exercise": "chest-supported-row", "sets": 3, "repMin": 10, "repMax": 10, "superset": "Zirkel", "note": "Zirkel A · RIR 1–2 · direkt weiter" },
+        { "exercise": "suitcase-carry", "sets": 3, "repMin": 30, "repMax": 40, "superset": "Zirkel", "note": "Zirkel A · pro Seite · schwer, aufrecht, die letzten 5 s fordern den Griff · 60–90 s Pause nach der Runde" },
+        { "exercise": "reverse-fly", "sets": 3, "repMin": 15, "repMax": 15, "note": "Haltung · RIR 1, Schulterblätter ziehen · Pause 60 s · vorgebeugt mit Kurzhanteln, Maschine oder Kabel" }
+      ]
+    },
+    {
+      "id": "kraft-b",
+      "name": "Kraft B – Heben + Ziehen",
+      "warmup": "8 Min: 90/90-Hüftmobilisation, Rotation der Brustwirbelsäule, Sprunggelenk – je 1 × 8–10, locker. Dazu 2 leichte Aufwärmsätze Kreuzheben.",
+      "note": "Woche 1–2 nach dem Trek: Grundübungen mit RIR 3–4, ab Woche 3 RIR 2. Kreuzheben: vor jedem Satz Rumpf anspannen (tief in den Bauch einatmen, Luft halten), Rücken neutral, Gewicht nah am Körper. Der Satz endet, sobald der Rücken sichtbar rund wird oder die Geschwindigkeit stark nachlässt. Steigern nur, wenn alle Sätze sauber waren. Zirkel B: die drei Übungen direkt hintereinander, danach 60–90 s Pause, insgesamt 3 Runden.",
+      "cooldown": "3–5 Min: Couch Stretch, Brustdehnung an der Wand oder im Türrahmen, Hängen an der Stange – je 2 × 30–45 s.",
+      "exercises": [
+        { "exercise": "medicine-ball-chest-pass", "sets": 4, "repMin": 4, "repMax": 4, "note": "Power, zählt zum Warm-up · gegen die Wand, maximal explosiv · ohne Ball: explosive Liegestütze, Hände heben kurz ab · Pause 60–90 s" },
+        { "exercise": "trap-bar-deadlift", "sets": 4, "repMin": 3, "repMax": 5, "superset": "Grund", "note": "RIR 2 · Pause 2–3 Min · im Wechsel mit Klimmzügen · alternativ normales Kreuzheben" },
+        { "exercise": "pull-up", "sets": 4, "repMin": 4, "repMax": 6, "superset": "Grund", "note": "RIR 2 · ggf. mit Zusatzgewicht · Pause 2–3 Min" },
+        { "exercise": "overhead-press", "sets": 3, "repMin": 6, "repMax": 6, "note": "stehend · RIR 2 · Pause 2 Min" },
+        { "exercise": "single-leg-rdl", "sets": 3, "repMin": 8, "repMax": 8, "superset": "Zirkel", "note": "Zirkel B · RIR 2 · 8 pro Seite · direkt weiter" },
+        { "exercise": "face-pull", "sets": 3, "repMin": 15, "repMax": 15, "superset": "Zirkel", "note": "Zirkel B · RIR 1–2 · direkt weiter" },
+        { "exercise": "farmers-walk", "sets": 3, "repMin": 40, "repMax": 40, "superset": "Zirkel", "note": "Zirkel B · schwer, aufrecht, die letzten 5 s fordern den Griff · 60–90 s Pause nach der Runde" },
+        { "exercise": "chest-dip", "sets": 3, "repMin": 8, "repMax": 12, "note": "RIR 1, später mit Zusatzgewicht · Oberkörper leicht nach vorn, Oberarme bis etwa parallel · nicht bis zum Versagen: Satz endet, wenn die Schultern nach vorn kippen · Pause 90 s" }
+      ]
+    },
+    {
+      "id": "bonus-hypertrophie",
+      "name": "Bonus – Hypertrophie",
+      "warmup": "5 Min: Armkreisen, Band-Pull-Aparts, 1 leichter Satz Schrägbank.",
+      "note": "Optional, ca. 40 Min. Am besten an einem Ruhetag, nicht direkt vor Kraft A. Passt er nicht in die Woche, fällt er ersatzlos weg.",
+      "exercises": [
+        { "exercise": "incline-bench-press-dumbbell", "sets": 3, "repMin": 8, "repMax": 12, "note": "Bank auf 30° · RIR 0–1 · Pause 90 s" },
+        { "exercise": "chest-fly", "sets": 2, "repMin": 12, "repMax": 15, "note": "RIR 0–1 · Pause 60 s · Kabelzug oder Butterfly-Maschine, alternativ Kurzhantel-Flys" },
+        { "exercise": "lateral-raise", "sets": 3, "repMin": 12, "repMax": 15, "superset": "H1", "note": "am Kabel oder mit Kurzhanteln · RIR 0–1 · Pause 60 s · im Wechsel mit Trizeps" },
+        { "exercise": "overhead-triceps-extension", "sets": 3, "repMin": 10, "repMax": 15, "superset": "H1", "note": "RIR 0–1 · Pause 60 s · Kabel oder Kurzhantel" },
+        { "exercise": "bicep-curl", "sets": 3, "repMin": 10, "repMax": 12, "superset": "H2", "note": "RIR 0–1 · Pause 60 s · im Wechsel mit Beinbeuger" },
+        { "exercise": "leg-curl", "sets": 2, "repMin": 10, "repMax": 12, "superset": "H2", "note": "RIR 0–1 · Pause 60–90 s · ohne Maschine: Gleit-Beinbeuger am Boden" }
+      ]
+    },
+    {
+      "id": "zone-2-stabilitaet",
+      "name": "Zone 2 + Stabilität",
+      "warmup": "Swings vor dem Cardio.",
+      "note": "Zone 2 = 60–70 % der maximalen Herzfrequenz: in ganzen Sätzen reden, aber nicht singen.",
+      "cooldown": "5 Min freie Mobility für Hüfte und Schultern – Fokus auf das, was sich steif anfühlt.",
+      "exercises": [
+        { "exercise": "kettlebell-swing", "sets": 5, "repMin": 10, "repMax": 10, "note": "Power: schwer und explosiv · Kraft aus der Hüfte, nicht aus den Armen · Pause 60 s · ohne Kettlebell: Kurzhantel an einem Ende halten" },
+        { "exercise": "zone-2-cardio", "sets": 1, "repMin": 40, "repMax": 40, "note": "gleichmäßiges Tempo · Rad, Rudergerät oder Laufband mit Steigung – möglichst immer dasselbe Gerät, sonst ist die Strecke nicht vergleichbar · Ø-Puls und Steigung eintragen" },
+        { "exercise": "turkish-get-up", "sets": 3, "repMin": 2, "repMax": 2, "note": "2 pro Seite · langsam und kontrolliert" },
+        { "exercise": "pallof-press", "sets": 2, "repMin": 10, "repMax": 10, "note": "10 pro Seite · Rumpf bleibt ruhig" },
+        { "exercise": "single-leg-stand-eyes-closed", "sets": 3, "repMin": 30, "repMax": 30, "note": "pro Seite · bei Bedarf an der Wand absichern · Zusatzgewicht optional" }
+      ]
+    },
+    {
+      "id": "intervalle-mobilitaet",
+      "name": "Intervalle + Mobilität",
+      "warmup": "10 Min locker auf demselben Gerät einfahren, zum Ende hin leicht steigern.",
+      "note": "Intervalle: 4 Min hart bei 85–95 % der max. Herzfrequenz (nur noch einzelne Worte), dazwischen je 3 Min locker. Erste 2 Wochen 3 statt 4 Intervalle, Deload-Woche 2.",
+      "cooldown": "8–10 Min Mobility-Flow für Hüfte und Schultern: z. B. 90/90, Brustwirbelsäule, Schulter-Dislocates mit Band, Knie-zur-Wand fürs Sprunggelenk (2 × 10 pro Seite).",
+      "exercises": [
+        { "exercise": "intervals-4x4", "sets": 4, "repMin": 4, "repMax": 4, "note": "Ein Satz pro Intervall: 4 Min hart · Strecke · Ø-Puls · dazwischen je 3 Min locker · gleiches Gerät für alle Intervalle" },
+        { "exercise": "copenhagen-plank", "sets": 3, "repMin": 20, "repMax": 30, "note": "pro Seite · Knie-Variante zum Einstieg · Zusatzgewicht optional" },
+        { "exercise": "dead-bug", "sets": 3, "repMin": 8, "repMax": 8, "note": "8 pro Seite · unterer Rücken bleibt am Boden · Zusatzgewicht optional" },
+        { "exercise": "deep-squat-hold", "sets": 3, "repMin": 45, "repMax": 60, "note": "Fersen am Boden · wenn du nach hinten kippst: festhalten (Türrahmen, Rack, TRX), Fersen 2–3 cm erhöhen oder eine leichte Scheibe vor der Brust halten · Hilfe über die Wochen reduzieren" }
+      ]
+    }
+  ]
+}
