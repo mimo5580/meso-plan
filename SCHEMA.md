@@ -17,9 +17,9 @@ Weitere Regeln:
   `id`s nicht.
 - Eine Übung, die nicht mehr vorkommt, darf aus `exercises` entfernt werden. In der App
   bleibt sie mit ihrer Historie erhalten.
-- Vor dem Committen prüfen, dass die Datei gültiges JSON ist und jede
-  `routines[].exercises[].exercise` auf eine `id` in `exercises` zeigt. Eine ungültige
-  Datei lehnt die App komplett ab und behält den alten Plan.
+- Vor jedem Commit `node validate.mjs` ausführen. Es prüft dieselben Regeln wie die App,
+  dazu, ob `version` erhöht wurde. Eine ungültige Datei lehnt die App komplett ab und
+  behält den alten Plan.
 
 ## Aufbau
 
@@ -131,7 +131,7 @@ Kniebeuge in Kraft A von 4 auf 5 Sätze:
 
 1. Bei `routines` → `"id": "kraft-a"` → Eintrag `"exercise": "squat"`: `"sets": 5`.
 2. `"version"` um 1 erhöhen, `"updatedAt"` auf heute setzen.
-3. JSON prüfen, committen, auf `main` pushen. Die App übernimmt es beim nächsten Öffnen.
+3. `node validate.mjs`, committen, auf `main` pushen. Die App übernimmt es beim nächsten Öffnen.
 
 ## Beispiel: neue Übung
 
