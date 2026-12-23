@@ -1,8 +1,8 @@
 {
   "format": "meso-plan",
   "schemaVersion": 1,
-  "version": 1,
-  "updatedAt": "2026-12-17",
+  "version": 2,
+  "updatedAt": "2026-12-23",
 
   "exercises": [
     { "id": "box-jump", "name": "Box Jump", "match": ["Box Jumps"], "define": { "loadConvention": "bodyweight", "tracksHeight": true, "muscles": {} } },
@@ -15,6 +15,7 @@
     { "id": "medicine-ball-chest-pass", "name": "Medicine Ball Chest Pass", "match": ["Medicine Ball Chest Throw", "Medizinball-Brustwurf", "Plyo Push Up", "Clap Push Up"], "define": { "loadConvention": "bodyweight", "muscles": {} } },
     { "id": "trap-bar-deadlift", "name": "Trap Bar Deadlift", "match": ["Deadlift (Trap bar)", "Hex Bar Deadlift", "Trap-Bar-Kreuzheben"], "define": { "loadConvention": "barbell_plates", "muscles": { "Glutes": 1, "Hamstrings": 0.5, "Quads": 0.5, "Lower Back": 0.5 }, "group": "Hip hinge" } },
     { "id": "pull-up", "name": "Pull Up", "match": ["Pull-Up", "Pull Ups", "Pullup", "Pull Up (Weighted)", "Weighted Pull Up", "Klimmzüge"], "define": { "loadConvention": "bodyweight_plus_load", "muscles": { "Lats": 1, "Biceps": 0.5 }, "group": "Vertical pull" } },
+    { "id": "pull-up-negative", "name": "Pull-up Negative", "match": ["Negative Pull Up", "Pull Up Negative", "Negative Klimmzüge"], "define": { "loadConvention": "bodyweight_plus_load", "muscles": { "Lats": 1, "Biceps": 0.5 }, "group": "Vertical pull" } },
     { "id": "overhead-press", "name": "Overhead Press (Barbell)", "match": ["Overhead Press", "Standing Overhead Press", "Military Press", "Schulterdrücken stehend"], "define": { "loadConvention": "barbell_plates", "muscles": { "Front Delts": 1, "Triceps": 0.5 }, "group": "Vertical press" } },
     { "id": "single-leg-rdl", "name": "Single Leg Romanian Deadlift (Dumbbell)", "match": ["Single Leg Romanian Deadlift", "Single Leg RDL", "Single-Leg RDL", "Einbeiniges rumänisches Kreuzheben"], "define": { "loadConvention": "per_dumbbell", "limbCount": 1, "isUnilateral": true, "muscles": { "Hamstrings": 1, "Glutes": 1 }, "group": "Hip hinge" } },
     { "id": "face-pull", "name": "Face Pull (Cable)", "match": ["Face Pull", "Face Pulls", "Cable Face Pull"], "define": { "loadConvention": "machine_stack", "muscles": { "Rear Delts": 1, "Upper Back": 0.5 }, "group": "Rear delt" } },
@@ -48,6 +49,7 @@
         { "exercise": "box-jump", "sets": 4, "repMin": 3, "repMax": 3, "note": "Power, zählt zum Warm-up · maximal explosiv, weich landen · Pause 60–90 s" },
         { "exercise": "squat", "sets": 4, "repMin": 4, "repMax": 6, "superset": "Grund", "note": "RIR 2 · Pause 2–3 Min · im Wechsel mit Schrägbankdrücken" },
         { "exercise": "incline-bench-press-barbell", "sets": 4, "repMin": 5, "repMax": 8, "superset": "Grund", "note": "RIR 2 · Bank auf 15–30° · Pause 2–3 Min · alternativ Kurzhanteln oder Multipresse" },
+        { "exercise": "pull-up-negative", "sets": 3, "repMin": 3, "repMax": 3, "note": "hochspringen oder hochsteigen, dann 5 s kontrolliert absenken bis zum gestreckten Arm · Pause 90 s · zweiter Klimmzug-Reiz der Woche, nicht bis zum Versagen" },
         { "exercise": "bulgarian-split-squat", "sets": 3, "repMin": 8, "repMax": 8, "superset": "Zirkel", "note": "Zirkel A · RIR 2 · 8 pro Seite · direkt weiter" },
         { "exercise": "chest-supported-row", "sets": 3, "repMin": 10, "repMax": 10, "superset": "Zirkel", "note": "Zirkel A · RIR 1–2 · direkt weiter" },
         { "exercise": "suitcase-carry", "sets": 3, "repMin": 30, "repMax": 40, "superset": "Zirkel", "note": "Zirkel A · pro Seite · schwer, aufrecht, die letzten 5 s fordern den Griff · 60–90 s Pause nach der Runde" },
@@ -63,7 +65,7 @@
       "exercises": [
         { "exercise": "medicine-ball-chest-pass", "sets": 4, "repMin": 4, "repMax": 4, "note": "Power, zählt zum Warm-up · gegen die Wand, maximal explosiv · ohne Ball: explosive Liegestütze, Hände heben kurz ab · Pause 60–90 s" },
         { "exercise": "trap-bar-deadlift", "sets": 4, "repMin": 3, "repMax": 5, "superset": "Grund", "note": "RIR 2 · Pause 2–3 Min · im Wechsel mit Klimmzügen · alternativ normales Kreuzheben" },
-        { "exercise": "pull-up", "sets": 4, "repMin": 4, "repMax": 6, "superset": "Grund", "note": "RIR 2 · ggf. mit Zusatzgewicht · Pause 2–3 Min" },
+        { "exercise": "pull-up", "sets": 5, "repMin": 2, "repMax": 3, "superset": "Grund", "note": "RIR 1–2: aufhören, solange noch ein sauberer Rep drin wäre · kein Fehlversuch · Pause 2–3 Min · Progression: alle Sätze bei 3 → nächstes Mal ein Satz mehr (max. 6); nach 6 × 3 → 4 × 4, dann zurück zu 4 × 4–6" },
         { "exercise": "overhead-press", "sets": 3, "repMin": 6, "repMax": 6, "note": "stehend · RIR 2 · Pause 2 Min" },
         { "exercise": "single-leg-rdl", "sets": 3, "repMin": 8, "repMax": 8, "superset": "Zirkel", "note": "Zirkel B · RIR 2 · 8 pro Seite · direkt weiter" },
         { "exercise": "face-pull", "sets": 3, "repMin": 15, "repMax": 15, "superset": "Zirkel", "note": "Zirkel B · RIR 1–2 · direkt weiter" },
