@@ -41,7 +41,10 @@ disagree, ask which one is meant.
   Blocks of 4 weeks: 3 building, 1 deload (half the sets, same weight).
 - Zone 2 is 60–70 % of max heart rate, intervals 4×4 at 85–95 %.
 
-## What you cannot see
+## Training data
 
-The logged workouts live only on the phone. When a change depends on performance
-("the squat stalls", "too long"), ask the user for the numbers before changing the plan.
+The logged workouts are uploaded by the app to the private repository
+`mimo5580/meso-data` after every workout (format: its `README.md`). Before a change that
+depends on performance ("the squat stalls", "the day takes too long", "time for a
+deload?"), read the recent months there and base the change on the numbers. If that
+repository is not in the session, ask the user to add it, or for the numbers.
